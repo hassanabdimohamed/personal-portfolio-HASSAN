@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hassan Abdi Mohamed — multilingual translator, educator, data collector, and community outreach professional in Kenya.">
+  <title>Hassan Abdi Mohamed — Portfolio</title>
+  <style>
+    :root {
+      --ink:#17231f; --muted:#5b6861; --paper:#f4f4ed;
+      --green:#2c6250; --lime:#d6ee85; --line:#d9ded6;
+      --coral:#db765c; --serif:Georgia,"Times New Roman",serif;
+      --sans:system-ui,-apple-system,"Segoe UI",sans-serif;
+    }
+    * { box-sizing:border-box }
+    html { scroll-behavior:smooth }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 var(--sans) }
+    a { color:inherit }
+    .wrap { width:min(1160px,calc(100% - 48px)); margin:auto }
+    header { height:74px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line) }
+    .brand { font-weight:750; text-decoration:none; letter-spacing:-.03em }
+    .brand span { color:var(--green) }
+    nav { display:flex; gap:22px; font-size:.88rem; color:var(--muted) }
+    nav a { text-decoration:none }
+    .hero { padding:80px 0; display:grid; grid-template-columns:1fr 340px; gap:70px; align-items:center }
+    .eyebrow { color:var(--green); font-size:.75rem; font-weight:750; letter-spacing:.15em; text-transform:uppercase }
+    h1 { font:clamp(3rem,7vw,6rem)/.98 var(--serif); letter-spacing:-.05em; margin:20px 0 }
+    .lead { max-width:620px; color:var(--muted); font-size:1.15rem }
+    .button { display:inline-block; margin:12px 10px 0 0; padding:12px 18px; border-radius:4px; background:var(--green); color:white; text-decoration:none; font-weight:650 }
+    .button.secondary { background:transparent; border:1px solid var(--line); color:var(--ink) }
+    .photo-card { height:365px; position:relative; overflow:hidden; border-radius:6px; background:var(--green); color:white }
+    .photo-card img { width:100%; height:100%; object-fit:cover; object-position:center 38% }
+    .photo-card .caption { position:absolute; inset:auto 0 0; padding:70px 25px 24px; background:linear-gradient(transparent,rgba(12,29,25,.9)) }
+    .photo-card h2 { font:1.8rem/1.15 var(--serif); margin:8px 0 }
+    .photo-card p { margin:0; color:#e0e9e3; font-size:.85rem }
+    .quick { display:grid; grid-template-columns:repeat(3,1fr); padding:22px 0; border-block:1px solid var(--line) }
+    .quick div { padding:0 22px; border-right:1px solid var(--line) }
+    .quick div:first-child { padding-left:0 }
+    .quick div:last-child { border:0 }
+    .quick b,.quick span { display:block }
+    .quick span { color:var(--muted); font-size:.82rem }
+    section { padding:78px 0 }
+    h2.section-title { font:clamp(2.3rem,4vw,3.4rem)/1.05 var(--serif); letter-spacing:-.04em; margin:10px 0 30px }
+    .about { display:grid; grid-template-columns:.8fr 1.2fr; gap:65px }
+    .about .intro { font:1.35rem/1.5 var(--serif) }
+    .muted { color:var(--muted) }
+    .skills { background:#fbfbf6 }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px }
+    .card { background:#fffefa; border:1px solid var(--line); padding:22px; border-radius:4px }
+    .card h3,.job h3,.edu h3 { font:1.2rem var(--serif); margin:8px 0 }
+    .card p,.job p,.edu p { color:var(--muted); font-size:.9rem; margin:0 }
+    .experience { background:#e9ede5 }
+    .job { display:grid; grid-template-columns:175px 1fr; gap:25px; padding:24px 0; border-top:1px solid #cdd5cb }
+    .date { color:var(--green); font-size:.85rem; font-weight:700 }
+    .job h3 { margin:0 0 3px; font-size:1.35rem }
+    .job ul { color:var(--muted); font-size:.9rem; margin:10px 0 0; padding-left:20px }
+    .columns { display:grid; grid-template-columns:1fr 1fr; gap:55px }
+    .edu { padding:17px 0; border-top:1px solid var(--line) }
+    .edu h3 { margin:0 0 4px }
+    .tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px }
+    .tag { padding:6px 10px; border:1px solid var(--line); border-radius:30px; color:var(--muted); background:#fffefa; font-size:.78rem }
+    .contact { background:var(--green); color:white; padding:65px 0 }
+    .contact h2 { max-width:730px; font:clamp(2.5rem,5vw,4rem)/1.05 var(--serif); margin:18px 0 }
+    .contact p { color:#d5e2da }
+    .contact .button { color:var(--ink); background:var(--lime) }
+    .contact-links { display:flex; flex-wrap:wrap; gap:22px; margin-top:20px; font-size:.9rem }
+    .contact-links a { text-decoration:none }
+    footer { padding:20px 0; color:var(--muted); font-size:.8rem }
+    @media(max-width:760px) {
+      .hero,.about,.columns { grid-template-columns:1fr; gap:28px }
+      .hero { padding:55px 0 }
+      .photo-card { height:340px }
+      .grid { grid-template-columns:1fr 1fr }
+      .job { grid-template-columns:1fr; gap:4px }
+      section { padding:58px 0 }
+      nav { gap:12px; font-size:.76rem }
+    }
+    @media(max-width:440px) {
+      .wrap { width:calc(100% - 32px) }
+      .grid { grid-template-columns:1fr }
+      nav a:nth-child(2),nav a:nth-child(4) { display:none }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#home">Hassan <span>Abdi Mohamed</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#experience">Experience</a><a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow">Multilingual professional · Kenya</div>
+        <h1>Clear words.<br>Careful work.<br>Community first.</h1>
+        <p class="lead">I bring together language, education, data collection, and community outreach to help people and projects connect with clarity and care.</p>
+        <a class="button" href="#contact">Let’s work together</a>
+        <a class="button secondary" href="#experience">Explore my experience</a>
+      </div>
+      <aside class="photo-card">
+        <img src="xasan.jpeg" alt="Hassan Abdi Mohamed">
+        <div class="caption">
+          <div class="eyebrow" style="color:#d6ee85">My focus</div>
+          <h2>Language, learning & reliable data</h2>
+          <p>Translation · Teaching · Data collection · Outreach</p>
+        </div>
+      </aside>
+    </section>
+
+    <div class="wrap quick">
+      <div><b>4 languages</b><span>Somali, English, Swahili, Arabic</span></div>
+      <div><b>People-centered</b><span>Education and community work</span></div>
+      <div><b>Project ready</b><span>Remote and field assignments</span></div>
+    </div>
+
+    <section class="wrap" id="about">
+      <div class="eyebrow">A little about me</div>
+      <h2 class="section-title">Work with purpose.</h2>
+      <div class="about">
+        <p class="intro">I’m Hassan, a multilingual professional based in Kenya, interested in work that makes information more useful and accessible.</p>
+        <div class="muted">
+          <p>My experience spans classroom teaching, household registration and survey work, community outreach, and translation. Across these roles, I value accurate records, respectful communication, and following project guidance carefully.</p>
+          <p>I’m also interested in AI data annotation, video description, captioning, transcription, and language review. I’m comfortable learning new digital tools and taking on remote or project-based assignments.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div class="wrap">
+        <div class="eyebrow">What I bring</div>
+        <h2 class="section-title">Skills & strengths</h2>
+        <div class="grid">
+          <article class="card"><div class="eyebrow">Language</div><h3>Translation & interpretation</h3><p>English, Somali, Arabic, and Swahili communication with care for meaning and context.</p></article>
+          <article class="card"><div class="eyebrow">AI & media</div><h3>Annotation & captioning</h3><p>Information labeling, video description, captioning, transcription, and language review.</p></article>
+          <article class="card"><div class="eyebrow">Data</div><h3>Field data collection</h3><p>Android-based household registration, interviews, data entry, and record keeping.</p></article>
+          <article class="card"><div class="eyebrow">Education</div><h3>Teaching & learning</h3><p>Lesson preparation, classroom support, learner progress tracking, and clear explanations.</p></article>
+          <article class="card"><div class="eyebrow">Community</div><h3>Outreach & inclusion</h3><p>Community engagement, mobilization, needs observation, and respectful communication.</p></article>
+          <article class="card"><div class="eyebrow">Digital</div><h3>Computer skills</h3><p>Microsoft Office, digital literacy, basic data analysis, and presentation skills.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="wrap">
+        <div class="eyebrow">Where I’ve contributed</div>
+        <h2 class="section-title">Experience</h2>
+        <article class="job"><div class="date">2023 – Present</div><div><h3>Translator & Interpreter</h3><p>Independent language work</p><ul><li>Translate and interpret across Somali, English, Arabic, and Swahili.</li><li>Focus on clear, context-aware communication and preserving meaning.</li></ul></div></article>
+        <article class="job"><div class="date">Sep 2023 – Mar 2026</div><div><h3>Private School Teacher</h3><p>Gedi Primary and Secondary Schools, including Junior Secondary</p><ul><li>Prepared and delivered lessons, assignments, and assessments.</li><li>Supported learners, tracked progress, and worked with parents and colleagues.</li></ul></div></article>
+        <article class="job"><div class="date">2023 – 2026</div><div><h3>Data Enumerator</h3><p>Danish Refugee Council (DRC)</p><ul><li>Supported data collection, recorded responses, and followed field instructions.</li></ul></div></article>
+        <article class="job"><div class="date">Sep 2024 – Aug 2026</div><div><h3>Survey Enumerator</h3><p>WFP, DRS, and PWJ</p><ul><li>Registered refugee households using an Android data collection application.</li><li>Conducted interviews, checked household details, and submitted complete records on time.</li></ul></div></article>
+        <article class="job"><div class="date">Jan – Jul 2023</div><div><h3>Volunteer Teacher</h3><p>Horiyal Primary School</p><ul><li>Supported classroom learning and encouraged learner participation.</li></ul></div></article>
+        <article class="job"><div class="date">Jul – Aug 2023</div><div><h3>Community Outreach Assistant</h3><p>Humanity & Inclusion (HI)</p><ul><li>Supported awareness activities, community mobilization, and activity records.</li></ul></div></article>
+      </div>
+    </section>
+
+    <section class="wrap" id="education">
+      <div class="eyebrow">Learning & development</div>
+      <h2 class="section-title">Education & training</h2>
+      <div class="columns">
+        <div>
+          <div class="edu"><h3>Bachelor’s in Business Administration</h3><p>University of the People · In progress</p></div>
+          <div class="edu"><h3>Refugee and Forced Migration Studies</h3><p>RLRH Foundations Certificate · University of Oxford, Refugee Studies Centre · 2026</p></div>
+          <div class="edu"><h3>International Certification of Digital Literacy</h3><p>ICDL · Danish Refugee Council · 2026</p></div>
+          <div class="edu"><h3>Kenya Certificate of Secondary Education</h3><p>Gedi Secondary School · 2019–2022 · Grade B+</p></div>
+          <div class="edu"><h3>Kenya Certificate of Primary Education</h3><p>Golden Elite Primary School · 2011–2018 · 271 marks</p></div>
+        </div>
+        <div>
+          <div class="eyebrow">Selected certificates & courses</div>
+          <div class="tags">
+            <span class="tag">CBC Training · KICD</span><span class="tag">ICT Integration · KICD</span>
+            <span class="tag">MEAL in Emergencies</span><span class="tag">PSEA · UNICEF</span>
+            <span class="tag">Education in Emergencies · UNICEF</span><span class="tag">Mental Health Awareness · OUK</span>
+            <span class="tag">MHPSS in Education</span><span class="tag">Disability Inclusion</span>
+            <span class="tag">Child Safeguarding</span><span class="tag">Child Protection & Education</span>
+            <span class="tag">WASH</span><span class="tag">Primary Data Analysis</span>
+            <span class="tag">Advanced Microsoft Excel</span><span class="tag">AI Literacy</span>
+            <span class="tag">Computer Packages</span>
+          </div>
+          <div class="edu" style="margin-top:20px"><h3>Languages</h3><p>Somali — Native · English — Fluent · Swahili/Kiswahili — Working proficiency · Arabic — Translation experience</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="eyebrow" style="color:#d6ee85">Start a conversation</div>
+        <h2>Have a project that needs thoughtful communication?</h2>
+        <p>Available for remote and project-based work.</p>
+        <a class="button" href="mailto:hassanabdimohamed2001@gmail.com">Email Hassan</a>
+        <div class="contact-links">
+          <a href="mailto:hassanabdimohamed2001@gmail.com">hassanabdimohamed2001@gmail.com</a>
+          <a href="tel:+254726472072">+254 726 472 072</a>
+          <span>Nairobi, Kenya</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">© 2026 Hassan Abdi Mohamed</footer>
+</body>
+</html>
